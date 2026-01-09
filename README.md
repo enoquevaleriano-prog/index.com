@@ -2,8 +2,8 @@
 <html lang="pt">
 <head>
 <meta charset="UTF-8">
-<title>TechUnlock Tools</title>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TechUnlock Tools | Hardware & Desbloqueio</title>
 
 <style>
 body{
@@ -14,13 +14,12 @@ body{
 }
 header{
     background:#0a0a0a;
-    color:#fff;
+    color:white;
     padding:20px;
     text-align:center;
 }
 header h1{
     margin:0;
-    font-size:26px;
 }
 nav{
     margin-top:10px;
@@ -31,46 +30,52 @@ nav a{
     text-decoration:none;
     font-weight:bold;
 }
-section{
-    padding:30px 15px;
-    max-width:1100px;
-    margin:auto;
-}
-h2{
-    color:#0a0a0a;
-}
-.cards{
-    display:grid;
-    grid-template-columns:repeat(auto-fit, minmax(250px,1fr));
-    gap:20px;
-}
-.card{
-    background:#fff;
-    padding:20px;
-    border-radius:10px;
-    box-shadow:0 4px 10px rgba(0,0,0,0.1);
-}
-.card button{
-    background:#25d366;
-    border:none;
-    padding:10px;
-    width:100%;
-    color:#fff;
-    border-radius:5px;
-    font-size:16px;
-    cursor:pointer;
-}
-.card button:hover{
-    background:#1da851;
-}
 .hero{
-    background:linear-gradient(135deg,#0a0a0a,#002f3f);
+    background:linear-gradient(135deg,#0a0a0a,#00394d);
     color:white;
     padding:40px 15px;
     text-align:center;
 }
-.hero p{
-    font-size:18px;
+section{
+    max-width:1100px;
+    margin:auto;
+    padding:30px 15px;
+}
+h2{
+    color:#0a0a0a;
+    margin-bottom:20px;
+}
+.produtos{
+    display:grid;
+    grid-template-columns:repeat(auto-fit, minmax(260px,1fr));
+    gap:20px;
+}
+.produto{
+    background:white;
+    border-radius:12px;
+    padding:20px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+    text-align:center;
+}
+.produto h3{
+    margin-top:0;
+}
+.produto p{
+    font-size:14px;
+}
+.preco{
+    font-weight:bold;
+    color:#0bbf64;
+    margin:10px 0;
+}
+.botao{
+    display:inline-block;
+    background:#25d366;
+    color:white;
+    padding:10px 16px;
+    border-radius:6px;
+    text-decoration:none;
+    margin-top:10px;
 }
 footer{
     background:#0a0a0a;
@@ -81,8 +86,8 @@ footer{
 }
 .whatsapp{
     position:fixed;
-    bottom:20px;
     right:20px;
+    bottom:20px;
     background:#25d366;
     color:white;
     padding:15px;
@@ -96,86 +101,109 @@ footer{
 <body>
 
 <header>
-<h1>TechUnlock Tools</h1>
-<nav>
-<a href="#hardware">Hardware</a>
-<a href="#desbloqueio">Desbloqueio Remoto</a>
-<a href="#como">Como Funciona</a>
-<a href="#contacto">Contacto</a>
-</nav>
+    <h1>TechUnlock Tools</h1>
+    <nav>
+        <a href="#hardware">Hardware</a>
+        <a href="#remoto">Desbloqueio Remoto</a>
+        <a href="#como">Como Funciona</a>
+        <a href="#contacto">Contacto</a>
+    </nav>
 </header>
 
 <div class="hero">
-<h2>Ferramentas Profissionais para Técnicos de Celulares</h2>
-<p>Venda de hardware especializado e aluguer de soluções avançadas de desbloqueio remoto.</p>
+    <h2>Ferramentas Profissionais para Técnicos de Celulares</h2>
+    <p>Venda de hardware especializado e aluguer de soluções avançadas de desbloqueio remoto.</p>
 </div>
 
+<!-- HARDWARE -->
 <section id="hardware">
 <h2>🛠️ Ferramentas de Hardware</h2>
-<div class="cards">
-<div class="card">
-<h3>Box de Desbloqueio</h3>
-<p>Compatível com múltiplas marcas e modelos.</p>
-<button>Comprar</button>
+
+<div class="produtos">
+
+<div class="produto">
+<h3>Box de Desbloqueio Z3X</h3>
+<p>Ferramenta profissional para desbloqueio e reparo de celulares Samsung.</p>
+<p class="preco">Preço: 8.500 MT</p>
+<a class="botao" href="https://wa.me/258879333353">Comprar pelo WhatsApp</a>
 </div>
 
-<div class="card">
-<h3>Programador EMMC</h3>
-<p>Reparo avançado de firmware e memória.</p>
-<button>Comprar</button>
+<div class="produto">
+<h3>Programador EMMC / UFS</h3>
+<p>Ideal para reparo avançado de firmware e recuperação de memória.</p>
+<p class="preco">Preço: 12.000 MT</p>
+<a class="botao" href="https://wa.me/258879333353">Comprar pelo WhatsApp</a>
 </div>
 
-<div class="card">
-<h3>Fonte de Alimentação</h3>
-<p>Fonte regulável para bancada técnica.</p>
-<button>Comprar</button>
+<div class="produto">
+<h3>Fonte de Alimentação Digital</h3>
+<p>Fonte regulável para bancada técnica de celulares.</p>
+<p class="preco">Preço: 4.500 MT</p>
+<a class="botao" href="https://wa.me/258879333353">Comprar pelo WhatsApp</a>
 </div>
+
+<div class="produto">
+<h3>Microscópio para Soldagem</h3>
+<p>Equipamento essencial para micro-soldagem e reparos precisos.</p>
+<p class="preco">Preço: 9.800 MT</p>
+<a class="botao" href="https://wa.me/258879333353">Comprar pelo WhatsApp</a>
+</div>
+
 </div>
 </section>
 
-<section id="desbloqueio">
+<!-- REMOTO -->
+<section id="remoto">
 <h2>🌐 Aluguer de Desbloqueio Remoto</h2>
-<div class="cards">
-<div class="card">
-<h3>FRP Remoto</h3>
-<p>Remoção de conta Google à distância.</p>
-<button>Alugar</button>
+
+<div class="produtos">
+
+<div class="produto">
+<h3>FRP Remoto (Google)</h3>
+<p>Remoção de conta Google à distância, rápido e seguro.</p>
+<p class="preco">Aluguer: 1.200 MT</p>
+<a class="botao" href="https://wa.me/258879333353">Solicitar Serviço</a>
 </div>
 
-<div class="card">
+<div class="produto">
 <h3>iCloud Remote</h3>
-<p>Serviço remoto seguro e confiável.</p>
-<button>Alugar</button>
+<p>Serviço remoto para desbloqueio de iPhones compatíveis.</p>
+<p class="preco">Aluguer: Sob consulta</p>
+<a class="botao" href="https://wa.me/258879333353">Solicitar Serviço</a>
 </div>
 
-<div class="card">
+<div class="produto">
 <h3>MDM / Knox</h3>
-<p>Soluções empresariais e corporativas.</p>
-<button>Alugar</button>
+<p>Soluções empresariais para dispositivos corporativos.</p>
+<p class="preco">Aluguer: Sob consulta</p>
+<a class="botao" href="https://wa.me/258879333353">Solicitar Serviço</a>
 </div>
+
 </div>
 </section>
 
+<!-- COMO FUNCIONA -->
 <section id="como">
 <h2>📋 Como Funciona</h2>
 <p>
 1️⃣ Escolha a ferramenta ou serviço<br>
-2️⃣ Entre em contacto via WhatsApp<br>
-3️⃣ Pagamento confirmado<br>
-4️⃣ Entrega ou acesso remoto imediato
+2️⃣ Contacte-nos pelo WhatsApp<br>
+3️⃣ Confirmação do pagamento<br>
+4️⃣ Entrega do hardware ou acesso remoto imediato
 </p>
 </section>
 
+<!-- CONTACTO -->
 <section id="contacto">
 <h2>📞 Contacto</h2>
-<p>Atendimento rápido via WhatsApp</p>
+<p>Atendimento rápido e profissional via WhatsApp.</p>
 </section>
 
 <footer>
 © 2026 – TechUnlock Tools | Criado por Inoque Valério António
 </footer>
 
-<a class="whatsapp" href="https://wa.me/258879333353" target="_blank">💬</a>
+<a class="whatsapp" href="https://wa.me/258879333353">💬</a>
 
 </body>
 </html>
